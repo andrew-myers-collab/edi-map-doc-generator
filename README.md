@@ -1,5 +1,7 @@
 # edi-map-doc-generator
 
+[![ci](https://github.com/andrew-myers-collab/edi-map-doc-generator/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/edi-map-doc-generator/actions/workflows/ci.yml)
+
 An EDI map often lives only inside a translator, so partners and new team members cannot see which X12 element goes to which business field. This tool reads X12 sample files and a JSON map file. It writes a mapping specification (Markdown and HTML) with segment and element usage, sample values, target fields, and a list of unmapped or unused elements. Python 3, standard library only.
 
 ## Quick start
